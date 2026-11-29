@@ -17,10 +17,10 @@
     },
     "capture-media": {
       "source": "jd-solanki/ai",
-      "commit": "9a1d4d9c95bad47f1d097547866f8aab6731e212",
+      "commit": "32365a180a8341f2ce550b97637536d0e1a4f394",
       "sourceType": "github",
       "skillPath": "skills/in-progress/capture-media/SKILL.md",
-      "computedHash": "d671711ef4f06fe94befe4a5272742e7670f87676abb571da92b31c5c2739cf3"
+      "computedHash": "550929712522bf661cbeffa8bfe5468c0d79e5be7c85300e27ce6c76248c9684"
     },
     "clean-code": {
       "source": "jd-solanki/ai",

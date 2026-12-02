@@ -50,13 +50,6 @@
       "skillPath": "skills/engineering/codebase-design/SKILL.md",
       "computedHash": "d40f025dc1b0f2020663260f38f2bcb8d6ed3523afb11e5fda624b01238677e8"
     },
-    "coding": {
-      "source": "jd-solanki/ai",
-      "commit": "0be05731faa4afa76cdda6c57d082057108f3b44",
-      "sourceType": "github",
-      "skillPath": "skills/coding/coding/SKILL.md",
-      "computedHash": "484ac710bedd659086e646211e8146f6fd3abc5c4c85c0ce0798514ab0a66269"
-    },
     "context-engineering": {
       "source": "jd-solanki/ai",
       "commit": "0be05731faa4afa76cdda6c57d082057108f3b44",

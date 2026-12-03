@@ -239,6 +239,13 @@
       "skillPath": "skills/context-engineering/setup-project-context/SKILL.md",
       "computedHash": "27e1d11471a7823fe5694314189a57e94d8a88ee1741485268e9a78cea95dd0f"
     },
+    "shepherd-pr": {
+      "source": "jd-solanki/ai",
+      "commit": "4425659cb8704d1f8c853b8a1739437ca4f59c71",
+      "sourceType": "github",
+      "skillPath": "skills/in-progress/shepherd-pr/SKILL.md",
+      "computedHash": "6eaf6d555d35ea18a2c69a1ee717215ffdfca370d1dd8334a28ed6d9493121dd"
+    },
     "tdd": {
       "source": "jd-solanki/ai",
       "commit": "0be05731faa4afa76cdda6c57d082057108f3b44",

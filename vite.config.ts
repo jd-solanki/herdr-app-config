@@ -4,8 +4,16 @@ import { defineConfig } from "vite-plus";
 // writes jsconfig.json and Herdr's .d.ts files into every mod folder it checks.
 const GENERATED = ["apps/*/mods/**/*.js", "apps/*/mods/**/jsconfig.json", "apps/*/mods/**/*.d.ts"];
 // types/ is Herdr's generated API, refreshed by `pnpm run types`. The skills CLI owns the
-// installed skills: a reformat breaks their skills-lock.json hashes.
-const VENDORED = ["types/**", ".agents/**", ".claude/**", "skills-lock.json", ...GENERATED];
+// installed skills: a reformat breaks their skills-lock.json hashes. vendor/ holds other people's
+// mods as they ship them.
+const VENDORED = [
+  "types/**",
+  ".agents/**",
+  ".claude/**",
+  "skills-lock.json",
+  "vendor/**",
+  ...GENERATED,
+];
 
 export default defineConfig({
   staged: {

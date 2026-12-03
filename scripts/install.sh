@@ -1,6 +1,6 @@
 #!/bin/sh
-# Copies every app's mod folder (its build, mod.json and art) and the layouts into place, and
-# binds the keys.
+# Copies every app's mod folder (its build, mod.json and art), every vendored mod and the layouts
+# into place, and binds the keys.
 # `pnpm run setup` runs it after a build; `pnpm dev` after every save, so Herdr reloads.
 set -eu
 cd "$(dirname "$0")/.."
@@ -11,8 +11,8 @@ app="${HERDR_APP_HOME:-$HOME/.config/herdr-app}"
 place() { mkdir -p "$2"; rm -f "$2/$(basename "$1")"; cp "$1" "$2/"; }
 
 # herdr-app check writes jsconfig.json and .d.ts files into a mod folder; they never install.
-find apps/*/mods -type f ! -name jsconfig.json ! -name '*.d.ts' | while read -r file; do
-  inside=${file#apps/*/mods/}
+find apps/*/mods vendor/*/*/mods -type f ! -name jsconfig.json ! -name '*.d.ts' | while read -r file; do
+  inside=${file#*/mods/}
   place "$file" "$app/mods/$(dirname "$inside")"
 done
 for file in src/layouts/*.json; do place "$file" "$app/layouts"; done
@@ -38,14 +38,21 @@ if [ -f "$keys" ]; then
     let changed = false;
     for (const sections of wanted)
       for (const [section, bindings] of Object.entries(sections))
-        for (const [key, action] of Object.entries(bindings)) {
+        for (let [key, action] of Object.entries(bindings)) {
+          // Mods made on a Mac bind cmd-, which off macOS is the Super key. A mod section holds
+          // only while that mod has focus, so ctrl- is safe there; anywhere else it would take
+          // ctrl-z or ctrl-o from the program in the terminal.
+          if (process.platform !== "darwin" && key.startsWith("cmd-")) {
+            if (!section.startsWith("mod:")) continue;
+            key = key.replace(/^cmd-/, "ctrl-");
+          }
           keys[section] ??= {};
           if (JSON.stringify(keys[section][key]) === JSON.stringify(action)) continue;
           keys[section][key] = action;
           changed = true;
         }
     if (changed) fs.writeFileSync(path, `${JSON.stringify(keys, null, 2)}\n`);
-  ' "$keys" apps/*/keys.json || echo "WARNING: could not add the keys to $keys."
+  ' "$keys" apps/*/keys.json vendor/*/*/keys.json || echo "WARNING: could not add the keys to $keys."
 else
   echo "NOTE: open the Herdr app once, then run 'pnpm run setup' again to add the keys."
 fi

@@ -9,6 +9,7 @@
     "width": 1,
     "color": "border"
   },
+  "link_handlers": ["editor-links"],
   "children": [
     {
       "id": "sidebar",
@@ -146,14 +147,14 @@
                       "id": "files",
                       "type": "block",
                       "content": {
-                        "mod": "files"
+                        "mod": "file-explorer"
                       }
                     },
                     {
                       "id": "changes",
                       "type": "block",
                       "content": {
-                        "mod": "changes"
+                        "mod": "git-panel"
                       }
                     },
                     {
@@ -168,6 +169,19 @@
                       "type": "block",
                       "content": {
                         "mod": "github"
+                      }
+                    },
+                    {
+                      "id": "search",
+                      "type": "block",
+                      "content": {
+                        "mod": "project-search",
+                        "props": {
+                          "back": {
+                            "stack": "panel-body",
+                            "child": "files"
+                          }
+                        }
                       }
                     }
                   ]
@@ -184,6 +198,24 @@
           },
           "content": {
             "mod": "workspace-status"
+          }
+        },
+        {
+          "id": "search-keys",
+          "type": "block",
+          "size": {
+            "px": 0
+          },
+          "content": {
+            "mod": "project-search",
+            "props": {
+              "keys": true,
+              "show": {
+                "panel": "panel",
+                "stack": "panel-body",
+                "child": "search"
+              }
+            }
           }
         }
       ]

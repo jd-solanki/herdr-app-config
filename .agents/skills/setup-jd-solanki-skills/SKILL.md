@@ -24,6 +24,7 @@ intentionally separate because Claude Code receives additional instructions.
 
 ```markdown
 - Always load `/ponytail` skill on new session with `ultra` parameter
+- Prefer speed & accuracy
 - Use precise domain term instead of describing the whole concept
 - Prefer decision-focused asks over context dumping
 ```
@@ -75,6 +76,7 @@ The block:
   - "`--no-folding` breaks `~/.agents`" = fence. "we tried it last week" = changelog.
 - **A commit body carries the why.** Its reader has the diff, not the conversation, and needs the reason to make the same change on paths the diff never touched.
 - Reference an issue or PR as `owner/repo#N` in commit messages and PR bodies: a commit can land in another repository, where `#N` names a different item.
+- Use `ctx7` CLI for technical documentation search
 
 ## Core Engineering Principles
 
@@ -134,5 +136,6 @@ one row per skill, until every catalog entry has a row:
 - A source the catalog lists without named skills takes one row with Skill `—`.
 - Status is one of `✅ installed`, `✅ installed (global)` or `❌ missing`.
 
-Below the table, recommend the missing skills that fit this project, each with its reason.
+Below the table, recommend every missing skill the catalog marks **mandatory**, and the other
+missing skills that fit this project, each with its reason.
 Then name the skills a lock file installs from a catalog source that the catalog omits.

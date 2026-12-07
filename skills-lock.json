@@ -218,8 +218,8 @@
       "sourceType": "github"
     },
     "run-qa": {
-      "commit": "ffe7041cc26ffb271a37daf428e263514b6e46fb",
-      "computedHash": "2d9f3524e525a430970c3b29c638f4c33f0a3d0c93cf5414dcac57a192cbc911",
+      "commit": "16a8aa340a53006934056f8d6e47fd8f15f8904f",
+      "computedHash": "d6860c15372d5f54332839535c53adccf0bdfa89cb8c0b1c6d49eaa528bc830f",
       "skillPath": "skills/in-progress/run-qa/SKILL.md",
       "source": "jd-solanki/ai",
       "sourceType": "github"

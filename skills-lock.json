@@ -260,8 +260,8 @@
       "sourceType": "github"
     },
     "ui-prototype": {
-      "commit": "4693259c132c46779a51a28541dee9a2de680768",
-      "computedHash": "7c8a46fb5dfbdf860eda7a229cc8e54c2d80cd1273c28c354c0497ca8fb811e9",
+      "commit": "dda9eb43ce5b905686efa551aa6eee1820bb2cce",
+      "computedHash": "5e8b8f31bf63cfaaf432e968bcddbb3e3b2b2eecfe5adfa0f3d63fae2ad07306",
       "skillPath": "skills/in-progress/ui-prototype/SKILL.md",
       "source": "jd-solanki/ai",
       "sourceType": "github"

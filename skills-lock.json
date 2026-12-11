@@ -211,8 +211,8 @@
       "sourceType": "github"
     },
     "review-pr": {
-      "commit": "4693259c132c46779a51a28541dee9a2de680768",
-      "computedHash": "e9c20fd6673d5ba5e7c9db6c2fbafe55bb4c7037d8216768c53748e2051d239a",
+      "commit": "74dd3401602ce484da23d378cab50fd828cdbeb3",
+      "computedHash": "7e268c8f58dee27888b1203a55ba1ec79498031c0e65d1e49394da68de22b3c3",
       "skillPath": "skills/in-progress/review-pr/SKILL.md",
       "source": "jd-solanki/ai",
       "sourceType": "github"

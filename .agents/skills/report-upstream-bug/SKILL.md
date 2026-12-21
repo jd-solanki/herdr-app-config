@@ -9,15 +9,14 @@ metadata:
 
 # Report Upstream Bug
 
-Run every step that applies, unasked. Tracking and the workaround comment are part of
-the job.
+Run every step that applies, unasked. Tracking is part of the job.
 
 ## 1. Look upstream first
 
 Search the package's issues and pull requests, open and recently closed, by concept.
 
 - **A fix PR exists.** Skip the repro and the filing. Link the PR from the tracking
-  issue and the workaround comment, and patch from it. Go to step 4.
+  issue. Go to step 4.
 - **An open issue exists.** You will comment on it instead of filing a new one. Build
   the repro anyway, unless the issue already has one that runs.
 
@@ -25,9 +24,9 @@ Search the package's issues and pull requests, open and recently closed, by conc
 
 ## 2. Build the repro
 
-Build it in a forked subagent (`subagent_type: "fork"`): it starts with everything the
-investigation found, and the host conversation stays on its own task. Several bugs get
-one fork each, run in parallel. Repro work lives in the worktree below. The host repo's
+Build it in a subagent that starts with everything the investigation found: a fork of this
+conversation where your harness can fork one, else a brief that carries those findings. The
+host conversation stays on its own task. Several bugs get one subagent each, run in parallel. Repro work lives in the worktree below. The host repo's
 uncommitted changes belong to someone else, so leave them alone.
 
 Repros live in `jd-solanki/reproductions`, cloned at
@@ -109,16 +108,6 @@ after the upstream one.
 
 **Done when:** every upstream issue, comment and PR from this run has its tracking
 issue, carrying both labels.
-
-## 5. Mark the workaround
-
-When we ship a workaround, its comment names both issues and marks it temporary:
-
-```ts
-// Temporary workaround for <upstream issue URL>, tracked in <our issue URL>.
-```
-
-**Done when:** every workaround in the change carries this comment.
 
 ## Fixing it upstream
 

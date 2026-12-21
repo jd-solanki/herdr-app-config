@@ -16,8 +16,8 @@ metadata:
 ## Two ways in
 
 - **Another skill invoked you.** This file is reference. Go back to that skill's steps.
-- **The user typed `/context-engineering`.** Their decision: `$ARGUMENTS`. If that is
-  empty, ask for it. Then read [`UPDATE.md`](./UPDATE.md) and follow it.
+- **The user typed `/context-engineering`.** Their decision is the text they typed
+  after it. If there is none, ask for it. Then read [`UPDATE.md`](./UPDATE.md) and follow it.
 
 Read [`TEMPLATES.md`](./TEMPLATES.md) before you write any context file.
 
@@ -43,7 +43,7 @@ a decision nobody made.
 
 | Tier | File | Loads |
 | --- | --- | --- |
-| 1 | `AGENTS.md` / `CLAUDE.md` | every turn — behaviour and the gate |
+| 1 | `AGENTS.md` | every turn — behaviour and the gate |
 | 2 | `CONTRIBUTING.md` | every session — what the project is, its status, how to contribute |
 | 2 | `skills/internal/project-context/SKILL.md` | every session — the rules and the table |
 | 2 | `glossary.md` | every session — the words used across domains |

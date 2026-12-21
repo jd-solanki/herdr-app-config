@@ -245,6 +245,13 @@
       "source": "jd-solanki/ai",
       "sourceType": "github"
     },
+    "software-factory": {
+      "commit": "bfb17455cbf5734f1394bf5a1bc0927e04659ee5",
+      "computedHash": "3b77d3f49e85f33c1e237c8e304fa10188914c2a96614fa0d4dc64033345f2ce",
+      "skillPath": "skills/in-progress/software-factory/SKILL.md",
+      "source": "jd-solanki/ai",
+      "sourceType": "github"
+    },
     "tdd": {
       "commit": "5c470661e92ff39fb5b08b8ed428b1d50e297109",
       "computedHash": "054e6156b3f82f2ecd1a22547104cf60b62c9049d64027658040c55e501dc108",

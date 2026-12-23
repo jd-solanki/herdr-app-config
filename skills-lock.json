@@ -57,8 +57,8 @@
       "sourceType": "github"
     },
     "context7-cli": {
-      "commit": "c06841ef69327d3007203e249266ce7597d96f79",
-      "computedHash": "457b507354654aab4fb238bec9672adfad7c0185f510903e3954184113c9d3eb",
+      "commit": "ef58ddf64c640beb812532e278d27ffc31f6f963",
+      "computedHash": "a99fb832b805a9006b039e56a7c5624f9eba7b87f61b7bd53fdc5f0ecb115f39",
       "skillPath": "skills/context7-cli/SKILL.md",
       "source": "upstash/context7",
       "sourceType": "github"
@@ -211,8 +211,8 @@
       "sourceType": "github"
     },
     "review-pr": {
-      "commit": "5c17835c5d5537be719752a68452f53b684246ee",
-      "computedHash": "078b7a1082298cbdfceb5887916b465bffaa29a20f242c6bc0dcbcfa8a6f8bb9",
+      "commit": "9589679276c7c596188e9ba5f0db490edc2f5e02",
+      "computedHash": "471a1811c4d70ace7917ee5b4e1abcc1d86c150ef09b84322f87c17aa567bcf1",
       "skillPath": "skills/engineering/review-pr/SKILL.md",
       "source": "jd-solanki/ai",
       "sourceType": "github"
@@ -239,8 +239,8 @@
       "sourceType": "github"
     },
     "shepherd-pr": {
-      "commit": "5c17835c5d5537be719752a68452f53b684246ee",
-      "computedHash": "8958355ca358d0098eab03a8c94bc26f921d1f9848849394e406eda3a78b9ee7",
+      "commit": "9589679276c7c596188e9ba5f0db490edc2f5e02",
+      "computedHash": "28fa0e1b77f9dc75ed64586f7c1ce32f3447d526bc495802f6637bcfd0a670d4",
       "skillPath": "skills/in-progress/shepherd-pr/SKILL.md",
       "source": "jd-solanki/ai",
       "sourceType": "github"

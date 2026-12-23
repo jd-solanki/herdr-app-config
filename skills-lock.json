@@ -71,8 +71,8 @@
       "sourceType": "github"
     },
     "create-spec": {
-      "commit": "ab64d9d29e8af6ad0bfe4417dcbf60fab9c27b10",
-      "computedHash": "c15db97c3f51fb56047e8c38d39c7f88289592b4607661dcc21d35bacccee9c1",
+      "commit": "5c17835c5d5537be719752a68452f53b684246ee",
+      "computedHash": "94c4aaf1b57c25bbc77c3f2b9b7a2e8d0aacb0ebc685d680639636ac146efbfe",
       "skillPath": "skills/engineering/create-spec/SKILL.md",
       "source": "jd-solanki/ai",
       "sourceType": "github"
@@ -134,8 +134,8 @@
       "sourceType": "github"
     },
     "implement-spec": {
-      "commit": "ab64d9d29e8af6ad0bfe4417dcbf60fab9c27b10",
-      "computedHash": "e003bcfe4ff858ea73785c4c505817072b91994a65b624e6210c53c09b34a204",
+      "commit": "5c17835c5d5537be719752a68452f53b684246ee",
+      "computedHash": "18f07721c041e30699a99acd2349a3acbde9d4a21e1dcd9125ee4c064bb4d6ad",
       "skillPath": "skills/engineering/implement-spec/SKILL.md",
       "source": "jd-solanki/ai",
       "sourceType": "github"
@@ -148,8 +148,8 @@
       "sourceType": "github"
     },
     "improve-review-pr": {
-      "commit": "ab64d9d29e8af6ad0bfe4417dcbf60fab9c27b10",
-      "computedHash": "8f8b5d85a4fc6511efd4bc3a6b030469c697fe786119fefc8eec665a0b527905",
+      "commit": "5c17835c5d5537be719752a68452f53b684246ee",
+      "computedHash": "ca50b0c4315f7d61e531c366504567269b7085ea300de10deceeb8739ef5ac00",
       "skillPath": "skills/internal/improve-review-pr/SKILL.md",
       "source": "jd-solanki/ai",
       "sourceType": "github"
@@ -162,8 +162,8 @@
       "sourceType": "github"
     },
     "merge-renovate-prs": {
-      "commit": "ab64d9d29e8af6ad0bfe4417dcbf60fab9c27b10",
-      "computedHash": "1981ebff5e7dfaac5c39daeec36d23dd67482185fe55b913a9de638282519257",
+      "commit": "5c17835c5d5537be719752a68452f53b684246ee",
+      "computedHash": "469acad1639fa0f4fe852acd1cfb851950eff934d4bd9547663919a2bd778d74",
       "skillPath": "skills/engineering/merge-renovate-prs/SKILL.md",
       "source": "jd-solanki/ai",
       "sourceType": "github"
@@ -211,8 +211,8 @@
       "sourceType": "github"
     },
     "review-pr": {
-      "commit": "ab64d9d29e8af6ad0bfe4417dcbf60fab9c27b10",
-      "computedHash": "777aafbe2dee34b06d811026efa1f4db5b58a12d1960f0d40f4a782bcbcbf4f4",
+      "commit": "5c17835c5d5537be719752a68452f53b684246ee",
+      "computedHash": "078b7a1082298cbdfceb5887916b465bffaa29a20f242c6bc0dcbcfa8a6f8bb9",
       "skillPath": "skills/engineering/review-pr/SKILL.md",
       "source": "jd-solanki/ai",
       "sourceType": "github"
@@ -225,8 +225,8 @@
       "sourceType": "github"
     },
     "setup-jd-solanki-skills": {
-      "commit": "ab64d9d29e8af6ad0bfe4417dcbf60fab9c27b10",
-      "computedHash": "7c287a1bbc1a289130586c89236377c9f1c578f4515bf74560f258fc60dc5486",
+      "commit": "5c17835c5d5537be719752a68452f53b684246ee",
+      "computedHash": "18ed1284deceea911ae129ecad84dd86d244017a4fec825615bffbc894ae2923",
       "skillPath": "skills/scaffolding/setup-jd-solanki-skills/SKILL.md",
       "source": "jd-solanki/ai",
       "sourceType": "github"

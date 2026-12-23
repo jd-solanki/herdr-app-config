@@ -127,10 +127,10 @@
       "sourceType": "github"
     },
     "implement": {
-      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
-      "computedHash": "abe188a500831f368a485445255512b072da7c136d9be3ff3bc20c23b6109ee8",
+      "commit": "5c17835c5d5537be719752a68452f53b684246ee",
+      "computedHash": "2d0b8d4c16a185500137d8a2e5f362c6f15449fd883453bb259ddf1bb679d103",
       "skillPath": "skills/engineering/implement/SKILL.md",
-      "source": "mattpocock/skills",
+      "source": "jd-solanki/ai",
       "sourceType": "github"
     },
     "implement-spec": {
@@ -239,8 +239,8 @@
       "sourceType": "github"
     },
     "shepherd-pr": {
-      "commit": "ab64d9d29e8af6ad0bfe4417dcbf60fab9c27b10",
-      "computedHash": "d205e07ce72783e7d04bb6bdf2efbd2f38e0195ceef7be111db3c0ed8f67a861",
+      "commit": "5c17835c5d5537be719752a68452f53b684246ee",
+      "computedHash": "8958355ca358d0098eab03a8c94bc26f921d1f9848849394e406eda3a78b9ee7",
       "skillPath": "skills/in-progress/shepherd-pr/SKILL.md",
       "source": "jd-solanki/ai",
       "sourceType": "github"

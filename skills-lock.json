@@ -57,8 +57,8 @@
       "sourceType": "github"
     },
     "context7-cli": {
-      "commit": "ef58ddf64c640beb812532e278d27ffc31f6f963",
-      "computedHash": "a99fb832b805a9006b039e56a7c5624f9eba7b87f61b7bd53fdc5f0ecb115f39",
+      "commit": "3925157a3b3e931f5e8fc8538d2c6ba73568f2b8",
+      "computedHash": "e66515158ade1b2b2199019287469a70beb4f06174561183291b43650fe2ff3a",
       "skillPath": "skills/context7-cli/SKILL.md",
       "source": "upstash/context7",
       "sourceType": "github"
@@ -99,8 +99,8 @@
       "sourceType": "github"
     },
     "find-docs": {
-      "commit": "c06841ef69327d3007203e249266ce7597d96f79",
-      "computedHash": "80e435f2020187d04db0458a72f1c3cc0d5a16ab2d252bd06719a746136b89c1",
+      "commit": "3925157a3b3e931f5e8fc8538d2c6ba73568f2b8",
+      "computedHash": "afc855bea55d79370dbf8c5680d41e3e0d228cb5d70c359de3f5468624b07d2d",
       "skillPath": "skills/find-docs/SKILL.md",
       "source": "upstash/context7",
       "sourceType": "github"
@@ -225,8 +225,8 @@
       "sourceType": "github"
     },
     "setup-jd-solanki-skills": {
-      "commit": "888777e1a9bbf9a83a9f5bc4d8091b662f9d583b",
-      "computedHash": "18ed1284deceea911ae129ecad84dd86d244017a4fec825615bffbc894ae2923",
+      "commit": "df5a874e809c22d9895cb2ae7ef30eb5bd106d86",
+      "computedHash": "87fc6dee213191c621d4eb159e4344d652709dc6c9f88309a6dba8ddf967389c",
       "skillPath": "skills/scaffolding/setup-jd-solanki-skills/SKILL.md",
       "source": "jd-solanki/ai",
       "sourceType": "github"
@@ -260,8 +260,8 @@
       "sourceType": "github"
     },
     "ui": {
-      "commit": "888777e1a9bbf9a83a9f5bc4d8091b662f9d583b",
-      "computedHash": "1c02cdbca2f6a0ad43d46bae27bd7d80166f1285fb508ab8d5ef141f1005303c",
+      "commit": "df5a874e809c22d9895cb2ae7ef30eb5bd106d86",
+      "computedHash": "1db9af66a032200fdeb22c8e149a968fca9ba69789e996aed657dbd939b0aeb1",
       "skillPath": "skills/design/ui/SKILL.md",
       "source": "jd-solanki/ai",
       "sourceType": "github"

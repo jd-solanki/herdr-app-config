@@ -71,8 +71,8 @@
       "sourceType": "github"
     },
     "create-spec": {
-      "commit": "888777e1a9bbf9a83a9f5bc4d8091b662f9d583b",
-      "computedHash": "94c4aaf1b57c25bbc77c3f2b9b7a2e8d0aacb0ebc685d680639636ac146efbfe",
+      "commit": "49e34869bc0abc8be6980ba7c526691edc4b5a65",
+      "computedHash": "c773e4b7c349785c7c3660c9d3802a7ef1b619f40750ca0e09d118ab01ae3510",
       "skillPath": "skills/engineering/create-spec/SKILL.md",
       "source": "jd-solanki/ai",
       "sourceType": "github"
@@ -134,8 +134,8 @@
       "sourceType": "github"
     },
     "implement-spec": {
-      "commit": "f54c622ab4cad25a17c2f2e171dcfea2f8d6bd9a",
-      "computedHash": "7c96bdeef87b158d8719686fa9d4a7bdbff876ec1115b7f098f3aade874787b3",
+      "commit": "49e34869bc0abc8be6980ba7c526691edc4b5a65",
+      "computedHash": "6ead30da6f313543321c13d4921f0553dbd184e69219b7dd63971070a42aca84",
       "skillPath": "skills/engineering/implement-spec/SKILL.md",
       "source": "jd-solanki/ai",
       "sourceType": "github"
@@ -225,8 +225,8 @@
       "sourceType": "github"
     },
     "setup-jd-solanki-skills": {
-      "commit": "f54c622ab4cad25a17c2f2e171dcfea2f8d6bd9a",
-      "computedHash": "95dbdac4722677dfd8c17ebcd0415bf30593cf982d223ae10a1b263877ca732d",
+      "commit": "49e34869bc0abc8be6980ba7c526691edc4b5a65",
+      "computedHash": "35f2e37dd96b98cf9cd6bb8573c91c2cdde6ecf7d92a7705f7cf94aef029caae",
       "skillPath": "skills/scaffolding/setup-jd-solanki-skills/SKILL.md",
       "source": "jd-solanki/ai",
       "sourceType": "github"
@@ -246,8 +246,8 @@
       "sourceType": "github"
     },
     "software-factory": {
-      "commit": "888777e1a9bbf9a83a9f5bc4d8091b662f9d583b",
-      "computedHash": "3b77d3f49e85f33c1e237c8e304fa10188914c2a96614fa0d4dc64033345f2ce",
+      "commit": "49e34869bc0abc8be6980ba7c526691edc4b5a65",
+      "computedHash": "9a0955044b5bd470ba3e023cd16a70a68a0dddd699f40747b344d9b614fb5a64",
       "skillPath": "skills/in-progress/software-factory/SKILL.md",
       "source": "jd-solanki/ai",
       "sourceType": "github"

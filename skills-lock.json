@@ -190,8 +190,8 @@
       "sourceType": "github"
     },
     "report-upstream-bug": {
-      "commit": "888777e1a9bbf9a83a9f5bc4d8091b662f9d583b",
-      "computedHash": "9f4334812e4190a72a91a5d1ee73cc5f998935900dfb8bbc7126975456bf4cb9",
+      "commit": "48a5b1f150460b0e4a39c86d651c16cdccfed6e7",
+      "computedHash": "caeff14d2bff29910481084233879c085593d96fc4c2964fc0ce974551e2d144",
       "skillPath": "skills/engineering/report-upstream-bug/SKILL.md",
       "source": "jd-solanki/ai",
       "sourceType": "github"

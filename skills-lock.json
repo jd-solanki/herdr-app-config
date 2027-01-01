@@ -71,8 +71,8 @@
       "sourceType": "github"
     },
     "create-spec": {
-      "commit": "49e34869bc0abc8be6980ba7c526691edc4b5a65",
-      "computedHash": "c773e4b7c349785c7c3660c9d3802a7ef1b619f40750ca0e09d118ab01ae3510",
+      "commit": "25ce2e950780fa9f392c5967247686d0a345815b",
+      "computedHash": "a2fcf63596525fe09b19c4824d11d705dfdd42d7fb38883a01bd1fdbb46d608d",
       "skillPath": "skills/engineering/create-spec/SKILL.md",
       "source": "jd-solanki/ai",
       "sourceType": "github"
@@ -134,8 +134,8 @@
       "sourceType": "github"
     },
     "implement-spec": {
-      "commit": "49e34869bc0abc8be6980ba7c526691edc4b5a65",
-      "computedHash": "6ead30da6f313543321c13d4921f0553dbd184e69219b7dd63971070a42aca84",
+      "commit": "25ce2e950780fa9f392c5967247686d0a345815b",
+      "computedHash": "acc6cbbe9f80c5ed018e6e4a2302fe83ed873accb6822e3c220efa16b4fd2f60",
       "skillPath": "skills/engineering/implement-spec/SKILL.md",
       "source": "jd-solanki/ai",
       "sourceType": "github"
